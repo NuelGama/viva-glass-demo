@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#07110d">
+    <meta name="description" content="Estudo de caso do Viva Glass, sistema web para gestão de uma vidraçaria.">
+    <title>Viva Glass | Estudo de caso</title>
+    <link rel="stylesheet" href="assets/css/style.css?v=20260802-3">
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header" data-header>
+        <div class="container navigation">
+            <a class="brand" href="#inicio" aria-label="Viva Glass — início">
+                <span class="brand-mark">VG</span>
+                <span><strong>Viva Glass</strong><small>Estudo de caso</small></span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Abrir menu" aria-controls="main-menu" aria-expanded="false" data-menu-button><span></span><span></span><span></span></button>
+            <nav id="main-menu" aria-label="Navegação principal" data-menu>
+                <a href="#projeto">Projeto</a>
+                <a href="#funcionalidades">Funcionalidades</a>
+                <a href="#tecnologias">Tecnologias</a>
+                <a href="#galeria">Telas</a>
+                <a class="nav-highlight" href="#codigo">Código privado</a>
+            </nav>
+        </div>
+    </header>
+    <main id="conteudo">
+        <section class="hero" id="inicio">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <p class="eyebrow">PROJETO COMERCIAL · ESTUDO DE CASO</p>
+                    <h1>Gestão completa para uma operação que trabalha <em>sob medida.</em></h1>
+                    <p class="hero-lead">O Viva Glass é um sistema web desenvolvido para centralizar o atendimento, os orçamentos e a rotina administrativa de uma empresa real do ramo de vidraçaria.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#galeria">Ver telas do projeto <span>↘</span></a>
+                        <a class="button button-ghost" href="#funcionalidades">Explorar funcionalidades</a>
+                    </div>
+                    <ul class="hero-facts">
+                        <li><strong>Web</strong><span>Aplicação responsiva</span></li>
+                        <li><strong>3 áreas</strong><span>Site, cliente e gestão</span></li>
+                        <li><strong>Privado</strong><span>Código comercial protegido</span></li>
+                    </ul>
+                </div>
+                <div class="system-preview reveal" aria-label="Representação visual do painel Viva Glass">
+                    <div class="preview-window">
+                        <div class="preview-bar"><span></span><span></span><span></span><small>Viva Glass · Painel</small></div>
+                        <div class="preview-layout">
+                            <aside><b>VG</b><i class="active"></i><i></i><i></i><i></i><i></i></aside>
+                            <div class="preview-main">
+                                <div class="preview-heading"><span></span><i></i></div>
+                                <div class="preview-stats"><i></i><i></i><i></i></div>
+                                <div class="preview-chart"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+                                <div class="preview-list"><i></i><i></i><i></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="preview-note">Interface representativa — dados reais não exibidos</span>
+                </div>
+            </div>
+        </section>
+        <section class="project-intro" id="projeto">
+            <div class="container split-heading reveal">
+                <div><p class="eyebrow">SOBRE O PROJETO</p><h2>Da operação fragmentada a um fluxo centralizado.</h2></div>
+                <p>O projeto conecta a presença digital da empresa à rotina interna. Solicitações que chegam pelo site seguem para o painel, onde podem ser acompanhadas do primeiro contato até a conclusão do serviço.</p>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container challenge-grid">
+                <article class="challenge-card problem reveal">
+                    <span class="card-label">01 · O problema</span>
+                    <h3>Informações espalhadas dificultavam a visão do negócio.</h3>
+                    <p>A empresa precisava organizar clientes, propostas, compromissos e movimentações em um único ambiente, reduzindo controles paralelos e melhorando o acompanhamento diário.</p>
+                    <ul><li>Atendimentos sem histórico centralizado</li><li>Orçamentos difíceis de acompanhar</li><li>Agenda desconectada da operação</li><li>Baixa visibilidade de estoque e financeiro</li></ul>
+                </article>
+                <article class="challenge-card solution reveal">
+                    <span class="card-label">02 · A solução</span>
+                    <h3>Uma plataforma pensada para toda a jornada.</h3>
+                    <p>Foi criada uma aplicação web com site institucional, área do cliente e painel administrativo, reunindo os módulos essenciais em uma interface consistente e responsiva.</p>
+                    <ul><li>Entrada de solicitações pelo site</li><li>Gestão administrativa por módulos</li><li>Acompanhamento pelo cliente</li><li>Indicadores para apoiar decisões</li></ul>
+                </article>
+            </div>
+        </section>
+        <section class="section features-section" id="funcionalidades">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div><p class="eyebrow eyebrow-light">PRINCIPAIS FUNCIONALIDADES</p><h2>Um sistema, várias frentes da operação.</h2></div>
+                    <p>Os módulos foram desenhados para compartilhar contexto e tornar as tarefas mais rápidas, claras e rastreáveis.</p>
+                </div>
+                <div class="features-grid">
+                    <article class="feature-card reveal"><span>01</span><h3>Site institucional</h3><p>Apresentação de serviços, projetos e captação estruturada de novos pedidos.</p></article>
+                    <article class="feature-card reveal"><span>02</span><h3>Clientes</h3><p>Cadastro, consulta e histórico de informações importantes para o atendimento.</p></article>
+                    <article class="feature-card reveal"><span>03</span><h3>Orçamentos</h3><p>Criação, organização e acompanhamento do fluxo comercial de cada solicitação.</p></article>
+                    <article class="feature-card reveal"><span>04</span><h3>Agenda</h3><p>Planejamento de visitas, instalações e compromissos ligados aos serviços.</p></article>
+                    <article class="feature-card reveal"><span>05</span><h3>Estoque</h3><p>Controle de itens e movimentações necessárias para apoiar a execução.</p></article>
+                    <article class="feature-card reveal"><span>06</span><h3>Financeiro</h3><p>Visão das entradas, despesas e informações financeiras da operação.</p></article>
+                    <article class="feature-card reveal"><span>07</span><h3>Área do cliente</h3><p>Acompanhamento de pedidos e comunicação centralizada com a empresa.</p></article>
+                    <article class="feature-card reveal"><span>08</span><h3>Dashboard</h3><p>Resumo visual dos dados mais relevantes para acompanhamento da gestão.</p></article>
+                </div>
+            </div>
+        </section>
+        <section class="section technologies" id="tecnologias">
+            <div class="container technology-layout">
+                <div class="reveal">
+                    <p class="eyebrow">BASE TÉCNICA</p>
+                    <h2>Tecnologias escolhidas para uma aplicação direta e sustentável.</h2>
+                    <p>Uma arquitetura web tradicional mantém a implantação acessível, o desempenho previsível e a manutenção compatível com o ambiente do cliente.</p>
+                </div>
+                <ul class="technology-list reveal">
+                    <li><strong>PHP</strong><span>Aplicação e regras de negócio</span></li>
+                    <li><strong>MySQL</strong><span>Persistência e organização dos dados</span></li>
+                    <li><strong>JavaScript</strong><span>Interações e recursos dinâmicos</span></li>
+                    <li><strong>HTML5</strong><span>Estrutura semântica das interfaces</span></li>
+                    <li><strong>CSS3</strong><span>Design responsivo e identidade visual</span></li>
+                    <li><strong>AJAX</strong><span>Atualizações sem recarga total</span></li>
+                </ul>
+            </div>
+        </section>
+        <section class="section process-section">
+            <div class="container">
+                <div class="section-heading reveal"><div><p class="eyebrow">DESAFIOS DO DESENVOLVIMENTO</p><h2>Mais do que telas: fluxos que precisam conversar.</h2></div></div>
+                <div class="process-grid">
+                    <article class="reveal"><span>01</span><div><h3>Modelar a operação</h3><p>Transformar processos reais da vidraçaria em módulos digitais simples de usar.</p></div></article>
+                    <article class="reveal"><span>02</span><div><h3>Conectar jornadas</h3><p>Manter continuidade entre o pedido público, o atendimento e a gestão interna.</p></div></article>
+                    <article class="reveal"><span>03</span><div><h3>Organizar permissões</h3><p>Separar acessos e informações conforme o perfil de cada pessoa no sistema.</p></div></article>
+                    <article class="reveal"><span>04</span><div><h3>Garantir responsividade</h3><p>Preservar clareza e eficiência em computadores, tablets e celulares.</p></div></article>
+                </div>
+            </div>
+        </section>
+        <section class="section role-section">
+            <div class="container role-card reveal">
+                <div><p class="eyebrow eyebrow-light">MINHA PARTICIPAÇÃO</p><h2>Desenvolvimento de ponta a ponta.</h2></div>
+                <div>
+                    <p>Atuei na construção do projeto, convertendo necessidades da empresa em uma solução web funcional e coerente. O trabalho envolveu arquitetura, banco de dados, implementação dos módulos, interfaces responsivas e evolução contínua da experiência.</p>
+                    <ul class="role-tags"><li>Levantamento de requisitos</li><li>Arquitetura da aplicação</li><li>Front-end</li><li>Back-end</li><li>Banco de dados</li><li>Interface responsiva</li></ul>
+                </div>
+            </div>
+        </section>
+        <section class="section gallery-section" id="galeria">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div><p class="eyebrow">GALERIA DE TELAS</p><h2>Uma visão do produto em funcionamento.</h2></div>
+                    <p>Capturas anonimizadas das principais áreas do sistema desenvolvido.</p>
+                </div>
+                <div class="gallery-grid">
+                    <article class="screen-placeholder reveal">
+                        <a class="screen-shot" href="screenshots/home.png" target="_blank" rel="noopener" aria-label="Abrir captura da página inicial">
+                            <img src="screenshots/home.png" alt="Página inicial do Viva Glass" loading="lazy">
+                            <span>Ver tela ↗</span>
+                        </a>
+                        <div><small>01 · SITE</small><h3>Página inicial</h3><p>Abrir tela ↗</p></div>
+                    </article>
+                    <article class="screen-placeholder reveal">
+                        <a class="screen-shot" href="screenshots/dashboard.png" target="_blank" rel="noopener" aria-label="Abrir captura do dashboard">
+                            <img src="screenshots/dashboard.png" alt="Dashboard administrativo do Viva Glass" loading="lazy">
+                            <span>Ver tela ↗</span>
+                        </a>
+                        <div><small>02 · PAINEL</small><h3>Dashboard</h3><p>Abrir tela ↗</p></div>
+                    </article>
+                    <article class="screen-placeholder reveal">
+                        <a class="screen-shot" href="screenshots/clientes.png" target="_blank" rel="noopener" aria-label="Abrir captura da gestão de clientes">
+                            <img src="screenshots/clientes.png" alt="Tela de gestão de clientes do Viva Glass" loading="lazy">
+                            <span>Ver tela ↗</span>
+                        </a>
+                        <div><small>03 · GESTÃO</small><h3>Clientes</h3><p>Abrir tela ↗</p></div>
+                    </article>
+                    <article class="screen-placeholder reveal">
+                        <a class="screen-shot" href="screenshots/orcamentos.png" target="_blank" rel="noopener" aria-label="Abrir captura da gestão de orçamentos">
+                            <img src="screenshots/orcamentos.png" alt="Tela de gestão de orçamentos do Viva Glass" loading="lazy">
+                            <span>Ver tela ↗</span>
+                        </a>
+                        <div><small>04 · COMERCIAL</small><h3>Orçamentos</h3><p>Abrir tela ↗</p></div>
+                    </article>
+                    <article class="screen-placeholder reveal">
+                        <a class="screen-shot" href="screenshots/agenda.png" target="_blank" rel="noopener" aria-label="Abrir captura da agenda">
+                            <img src="screenshots/agenda.png" alt="Agenda operacional do Viva Glass" loading="lazy">
+                            <span>Ver tela ↗</span>
+                        </a>
+                        <div><small>05 · OPERAÇÃO</small><h3>Agenda</h3><p>Abrir tela ↗</p></div>
+                    </article>
+                    <article class="screen-placeholder reveal">
+                        <a class="screen-shot" href="screenshots/estoque.png" target="_blank" rel="noopener" aria-label="Abrir captura do controle de estoque">
+                            <img src="screenshots/estoque.png" alt="Tela de controle de estoque do Viva Glass" loading="lazy">
+                            <span>Ver tela ↗</span>
+                        </a>
+                        <div><small>06 · OPERAÇÃO</small><h3>Estoque</h3><p>Abrir tela ↗</p></div>
+                    </article>
+                    <article class="screen-placeholder featured reveal">
+                        <a class="screen-shot" href="screenshots/financeiro.png" target="_blank" rel="noopener" aria-label="Abrir captura da gestão financeira">
+                            <img src="screenshots/financeiro.png" alt="Tela de gestão financeira do Viva Glass" loading="lazy">
+                            <span>Ver tela ↗</span>
+                        </a>
+                        <div><small>07 · GESTÃO</small><h3>Financeiro</h3><p>Abrir tela ↗</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="privacy-section" id="codigo">
+            <div class="container privacy-card reveal">
+                <span class="lock-mark">PRIVATE</span>
+                <div>
+                    <p class="eyebrow eyebrow-light">PRIVACIDADE DO CÓDIGO-FONTE</p>
+                    <h2>O produto é real. O código permanece protegido.</h2>
+                    <p>O código-fonte completo não faz parte deste repositório por se tratar de um projeto comercial desenvolvido para uma empresa real. Este site apresenta somente o estudo de caso, sem banco de dados, credenciais, informações internas ou dados de clientes.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container footer-content">
+            <a class="brand footer-brand" href="#inicio"><span class="brand-mark">VG</span><span><strong>Viva Glass</strong><small>Estudo de caso</small></span></a>
+            <p>Projeto apresentado exclusivamente para fins de portfólio.</p>
+            <a href="#inicio">Voltar ao topo ↑</a>
+        </div>
+    </footer>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
