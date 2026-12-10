@@ -2,6 +2,16 @@
 
 Site de apresentação do **Viva Glass**, sistema web desenvolvido para auxiliar a operação de uma empresa real do ramo de vidraçaria.
 
+## Projetos no portfólio
+
+### Cantinho dos Animais — Casa de Ração
+
+Prévia responsiva para uma loja de Saquarema, com catálogo demonstrativo, busca, sacola, localização e pedidos pelo WhatsApp.
+
+[**Abrir o site publicado**](https://cantinho-dos-animais-site.vercel.app/) · [Repositório público](https://github.com/NuelGama/cantinho-dos-animais-site)
+
+Os valores e a disponibilidade dos produtos são confirmados diretamente pela loja.
+
 Este repositório é um case de portfólio estático. Ele apresenta o contexto, as decisões de produto, as funcionalidades e a base técnica do projeto sem publicar o código-fonte comercial.
 
 ## Sobre o projeto
