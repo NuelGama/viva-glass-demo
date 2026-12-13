@@ -4,13 +4,17 @@ Site de apresentação do **Viva Glass**, sistema web desenvolvido para auxiliar
 
 ## Projetos no portfólio
 
-### Cantinho dos Animais — Casa de Ração
+### Pet Vida — Casa de Ração
 
 Prévia responsiva para uma loja de Saquarema, com catálogo demonstrativo, busca, sacola, localização e pedidos pelo WhatsApp.
 
-[**Abrir o site publicado**](https://cantinho-dos-animais-site.vercel.app/) · [Repositório público](https://github.com/NuelGama/cantinho-dos-animais-site)
+Prévia demonstrativa anonimizada; links externos removidos nesta versão.
 
 Os valores e a disponibilidade dos produtos são confirmados diretamente pela loja.
+
+### Pisoda — prévia de pizzaria
+
+Prévia responsiva de uma interface de delivery com cardápio, carrinho e fluxo de pedido pelo WhatsApp.
 
 Este repositório é um case de portfólio estático. Ele apresenta o contexto, as decisões de produto, as funcionalidades e a base técnica do projeto sem publicar o código-fonte comercial.
 
