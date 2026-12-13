@@ -8,7 +8,7 @@ Site de apresentação do **Viva Glass**, sistema web desenvolvido para auxiliar
 
 Prévia responsiva para uma loja de Saquarema, com catálogo demonstrativo, busca, sacola, localização e pedidos pelo WhatsApp.
 
-[pet-vida.vercel.app](https://pet-vida-nuelgama.vercel.app)
+[pet-vidaaa.vercel.app](https://pet-vidaaa.vercel.app)
 
 Os valores e a disponibilidade dos produtos são confirmados diretamente pela loja.
 
