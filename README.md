@@ -12,7 +12,7 @@ Prévia demonstrativa anonimizada; links externos removidos nesta versão.
 
 Os valores e a disponibilidade dos produtos são confirmados diretamente pela loja.
 
-### Pizorra — prévia de pizzaria
+### Pizoora — prévia de pizzaria
 
 Prévia responsiva de uma interface de delivery com cardápio, carrinho e fluxo de pedido pelo WhatsApp.
 
